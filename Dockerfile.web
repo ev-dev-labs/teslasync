@@ -71,7 +71,7 @@ RUN npm run build
 RUN find dist -name '*.map' -delete
 
 # Serve with a supported, digest-pinned nginx runtime.
-FROM nginx:1.31.5-alpine3.24@sha256:72ba65eb42c10344912a84ff42408db7d34f2feb642204570ab8fc5ffd29f1d3
+FROM nginx:1.31.11-alpine3.24@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e
 
 RUN apk upgrade --no-cache
 
